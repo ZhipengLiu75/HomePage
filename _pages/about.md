@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-<h1 id="about-me">🤵🏻 About Me</h1>
+<h1 id="about-me">🤵🏻 About Me <span class="last-updated">(Last updated: <time datetime="2026-12">2026.12</time>)</span></h1>
 
 I am currently a fourth-year Ph.D. student at the College of Software, Northeastern University, China.
 
