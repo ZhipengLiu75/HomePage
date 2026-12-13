@@ -59,22 +59,22 @@ First- and corresponding-author publications. ✉ Corresponding author; ⚖ Equa
 
 <ul class="publications">
   <li>
-    <span class="publication-title">Boundary-Repelling Regularization for Robust Feature Spaces in Long-Tailed Time Series Classification.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2026.134813">Boundary-Repelling Regularization for Robust Feature Spaces in Long-Tailed Time Series Classification.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Qinfangjin Zhao, Baixin Li, Xiaowen Ma, Yongsheng Huang, Bin Zhang, Binwu Wang.<br>
     In: Expert Systems with Applications, <strong>2027 (SCI-1, IF=9.4)</strong>.
   </li>
   <li>
-    <span class="publication-title">TimeFormer: Transformer with Attention Modulation Empowered by Temporal Characteristics for Time Series Forecasting.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2025.131040">TimeFormer: Transformer with Attention Modulation Empowered by Temporal Characteristics for Time Series Forecasting.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Xuan Tang, Baixin Li, Yongsheng Huang, Mingyang Geng, Changsheng Zhang, Bin Zhang and Binwu Wang.<br>
     In: Expert Systems with Applications, <strong>2026 (SCI-1, IF=9.4)</strong>.
   </li>
   <li>
-    <span class="publication-title">An Attributed Multiplex Network Enabled GNN-Based Stock Predictor with Observable and Non-Observable Information.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2025.129018">An Attributed Multiplex Network Enabled GNN-Based Stock Predictor with Observable and Non-Observable Information.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Qi Chu, Levin Kuhlmann, Changsheng Zhang, Wenwei Yue, Xuan Tang and Bin Zhang.<br>
     In: Expert Systems with Applications, <strong>2026 (SCI-1, IF=9.4)</strong>.
   </li>
   <li>
-    <span class="publication-title">A Dynamic Hypergraph Attention Network: Capturing Market-Wide Spatiotemporal Dependencies for Stock Selection.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.asoc.2024.112524">A Dynamic Hypergraph Attention Network: Capturing Market-Wide Spatiotemporal Dependencies for Stock Selection.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Xiaosha Xue, Changsheng Zhang, Wenwei Yue, and Bin Zhang.<br>
     In: Applied Soft Computing, <strong>2025 (SCI-2, IF=7.8)</strong>.
   </li>
