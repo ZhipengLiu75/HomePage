@@ -39,17 +39,17 @@ First- and corresponding-author publications. ✉ Corresponding author; ⚖ Equa
     In: Advances in Neural Information Processing Systems (<strong>NeurIPS 2026, CCF-A, Spotlight</strong>).
   </li>
   <li>
-    <span class="publication-title">We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1145/3774904.3792373">We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Xuan Tang, Haodong Jing, Mingyang Geng, Yongsheng Huang, Jialu Xu, Bin Zhang and Binwu Wang.<br>
     In: Proceedings of The ACM Web Conference (<strong>WWW 2026, CCF-A, Oral</strong>).
   </li>
   <li>
-    <span class="publication-title">DisMS-TS: Eliminating Redundant Multi-Scale Features for Time Series Classification.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1145/3746027.3754842">DisMS-TS: Eliminating Redundant Multi-Scale Features for Time Series Classification.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Binwu Wang, Xuan Tang, Qi Chu, Changsheng Zhang, Yongsheng Huang, and Bin Zhang.<br>
     In: ACM International Conference on Multimedia (<strong>ACM MM, 2025, CCF-A</strong>).
   </li>
   <li>
-    <span class="publication-title">A Distillation-Based Future-Aware Graph Neural Network for Stock Trend Prediction.</span><br>
+    <a class="publication-title" href="https://doi.org/10.1109/ICASSP49660.2025.10889901">A Distillation-Based Future-Aware Graph Neural Network for Stock Trend Prediction.</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Mingyang Geng, and Bin Zhang.<br>
     In: IEEE International Conference on Acoustics, Speech and Signal Processing (<strong>ICASSP, 2025, CCF-B</strong>).
   </li>
