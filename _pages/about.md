@@ -29,27 +29,27 @@ First- and corresponding-author publications. ✉ Corresponding author; ⚖ Equa
 
 <ul class="publications">
   <li>
-    <span class="publication-title">CaID: Disentangling Idiosyncratic Dynamics and Cross-Variable Dependencies for Multivariate Time Series Forecasting.</span><br>
+    <span class="publication-title">CaID: Disentangling Idiosyncratic Dynamics and Cross-Variable Dependencies for Multivariate Time Series Forecasting</span><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Qi Chu, Qinfangjin Zhao, Baixin Li, Hao Liu, Bin Zhang, Binwu Wang.<br>
     In: AAAI Conference on Artificial Intelligence (<strong>AAAI 2027, CCF-A</strong>).
   </li>
   <li>
-    <span class="publication-title">Beyond Linear Decoders: Dynamic Expert-Coupled Optimal Decoding for Time Series Forecasting.</span><br>
+    <span class="publication-title">Beyond Linear Decoders: Dynamic Expert-Coupled Optimal Decoding for Time Series Forecasting</span><br>
     Binwu Wang, <strong class="publication-author-self">Zhipeng Liu<sup>✉</sup></strong>, Zhengyang Zhou, Pengkun Wang, Yang Wang.<br>
     In: Advances in Neural Information Processing Systems (<strong>NeurIPS 2026, CCF-A, Spotlight</strong>).
   </li>
   <li>
-    <a class="publication-title" href="https://doi.org/10.1145/3774904.3792373">We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1145/3774904.3792373">We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Xuan Tang, Haodong Jing, Mingyang Geng, Yongsheng Huang, Jialu Xu, Bin Zhang and Binwu Wang.<br>
     In: Proceedings of The ACM Web Conference (<strong>WWW 2026, CCF-A, Oral</strong>).
   </li>
   <li>
-    <a class="publication-title" href="https://doi.org/10.1145/3746027.3754842">DisMS-TS: Eliminating Redundant Multi-Scale Features for Time Series Classification.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1145/3746027.3754842">DisMS-TS: Eliminating Redundant Multi-Scale Features for Time Series Classification</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Binwu Wang, Xuan Tang, Qi Chu, Changsheng Zhang, Yongsheng Huang, and Bin Zhang.<br>
     In: ACM International Conference on Multimedia (<strong>ACM MM, 2025, CCF-A</strong>).
   </li>
   <li>
-    <a class="publication-title" href="https://doi.org/10.1109/ICASSP49660.2025.10889901">A Distillation-Based Future-Aware Graph Neural Network for Stock Trend Prediction.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1109/ICASSP49660.2025.10889901">A Distillation-Based Future-Aware Graph Neural Network for Stock Trend Prediction</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Mingyang Geng, and Bin Zhang.<br>
     In: IEEE International Conference on Acoustics, Speech and Signal Processing (<strong>ICASSP, 2025, CCF-B</strong>).
   </li>
@@ -59,22 +59,22 @@ First- and corresponding-author publications. ✉ Corresponding author; ⚖ Equa
 
 <ul class="publications">
   <li>
-    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2026.134813">Boundary-Repelling Regularization for Robust Feature Spaces in Long-Tailed Time Series Classification.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2026.134813">Boundary-Repelling Regularization for Robust Feature Spaces in Long-Tailed Time Series Classification</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Qinfangjin Zhao, Baixin Li, Xiaowen Ma, Yongsheng Huang, Bin Zhang, Binwu Wang.<br>
     In: Expert Systems with Applications, <strong>2027 (SCI-1, IF=9.4)</strong>.
   </li>
   <li>
-    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2025.131040">TimeFormer: Transformer with Attention Modulation Empowered by Temporal Characteristics for Time Series Forecasting.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2025.131040">TimeFormer: Transformer with Attention Modulation Empowered by Temporal Characteristics for Time Series Forecasting</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Xuan Tang, Baixin Li, Yongsheng Huang, Mingyang Geng, Changsheng Zhang, Bin Zhang and Binwu Wang.<br>
     In: Expert Systems with Applications, <strong>2026 (SCI-1, IF=9.4)</strong>.
   </li>
   <li>
-    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2025.129018">An Attributed Multiplex Network Enabled GNN-Based Stock Predictor with Observable and Non-Observable Information.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2025.129018">An Attributed Multiplex Network Enabled GNN-Based Stock Predictor with Observable and Non-Observable Information</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Qi Chu, Levin Kuhlmann, Changsheng Zhang, Wenwei Yue, Xuan Tang and Bin Zhang.<br>
     In: Expert Systems with Applications, <strong>2026 (SCI-1, IF=9.4)</strong>.
   </li>
   <li>
-    <a class="publication-title" href="https://doi.org/10.1016/j.asoc.2024.112524">A Dynamic Hypergraph Attention Network: Capturing Market-Wide Spatiotemporal Dependencies for Stock Selection.</a><br>
+    <a class="publication-title" href="https://doi.org/10.1016/j.asoc.2024.112524">A Dynamic Hypergraph Attention Network: Capturing Market-Wide Spatiotemporal Dependencies for Stock Selection</a><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Xiaosha Xue, Changsheng Zhang, Wenwei Yue, and Bin Zhang.<br>
     In: Applied Soft Computing, <strong>2025 (SCI-2, IF=7.8)</strong>.
   </li>
