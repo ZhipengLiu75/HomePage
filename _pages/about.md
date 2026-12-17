@@ -16,6 +16,7 @@ I am currently a fourth-year Ph.D. student at the College of Software, Northeast
 
 <h1 id="-news">🎉 News</h1>
 
+- **2026.12:** One paper has been accepted by **ICLR 2027**.
 - **2026.12:** One paper has been accepted by **AAAI 2027**.
 - **2026.11:** 获得潍柴动力命名奖学金。
 - **2026.10:** One paper has been accepted by **ESWA**.
@@ -28,6 +29,11 @@ First- and corresponding-author publications. ✉ Corresponding author; ⚖ Equa
 ## Conference Papers
 
 <ul class="publications">
+  <li>
+    <span class="publication-title">PeakTS: Forecasting High-Value Regions via Risk-Conditioned Distribution Correction</span><br>
+    <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Yihao Zhao, Bin Zhang, Yuze Liu, Binwu Wang.<br>
+    In: International Conference on Learning Representations (<strong>ICLR 2027, CCF-A</strong>).
+  </li>
   <li>
     <span class="publication-title">CaID: Disentangling Idiosyncratic Dynamics and Cross-Variable Dependencies for Multivariate Time Series Forecasting</span><br>
     <strong class="publication-author-self">Zhipeng Liu</strong>, Peibo Duan, Qi Chu, Qinfangjin Zhao, Baixin Li, Hao Liu, Bin Zhang, Binwu Wang.<br>
